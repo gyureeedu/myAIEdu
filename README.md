@@ -21,6 +21,7 @@ src/front/       화면: index.html, css/, js/ (ES 모듈)
 data/edu.db      런타임 DB (소스 아님)
 tests/           unittest
 docs/ARCHITECTURE.md   계층 규칙, 요청 흐름, 기능 추가 순서
+docs/curriculum/       회차별 강의록, 실습 가이드, 예시 코드 (수업 교재, 서비스 소스 아님)
 ```
 
 ## 테스트

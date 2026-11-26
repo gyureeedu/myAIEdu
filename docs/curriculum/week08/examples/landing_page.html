@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8주차 실습: 내 서비스 소개 페이지</title>
+  <!-- 파일을 바로 열어 쓰는 실습용이라 상대 경로를 쓴다 (서버 없음) -->
+  <link rel="stylesheet" href="landing_page.css">
+</head>
+<body>
+  <div class="toolbar no-print">
+    <span id="edit-status">보기 모드</span>
+    <button type="button" id="edit-toggle">문구 편집</button>
+    <button type="button" id="reset-button">처음 문구로</button>
+  </div>
+
+  <!-- data-key가 붙은 요소만 편집·저장 대상이다 -->
+  <header class="hero">
+    <p class="eyebrow" data-key="brand">25년 차 물류 현장 코치 박정민</p>
+    <h1 data-key="headline">창고를 처음 맡으셨나요? 4주면 재고 실수가 줄어듭니다</h1>
+    <p class="lead" data-key="subline">중소기업 창고 관리자를 위한 1:1 현장 코칭</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>이런 고민, 있으시죠</h2>
+      <ul>
+        <li data-key="problem1">"재고 숫자가 장부랑 매번 안 맞아요."</li>
+        <li data-key="problem2">"출고가 밀리면 어디서부터 손대야 할지 모르겠어요."</li>
+        <li data-key="problem3">"물어볼 선배가 없어요."</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>이렇게 도와 드립니다</h2>
+      <ol>
+        <li data-key="step1">1주차: 현장 진단과 재고 위치 정리</li>
+        <li data-key="step2">2주차: 출고 순서표 만들기</li>
+        <li data-key="step3">3–4주차: 함께 운영해 보고 점검표로 마무리</li>
+      </ol>
+    </section>
+
+    <section class="why">
+      <h2>왜 저인가요</h2>
+      <p data-key="why">물류센터 세 곳을 운영하며 재고 오차율을 절반으로 줄였습니다.</p>
+    </section>
+
+    <section class="offer">
+      <h2>시작하기</h2>
+      <p class="price" data-key="price">첫 30분 진단 상담 무료 · 4주 코칭 패키지 가격은 상담 후 안내</p>
+      <p data-key="cta">오픈 프로필 "물류코치 박정민"으로 "상담 신청"이라고 남겨 주세요.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>이 페이지는 AI의 도움을 받아 작성했으며, 모든 경력과 내용은 본인이 확인했습니다.</p>
+  </footer>
+
+  <script src="landing_page.js"></script>
+</body>
+</html>

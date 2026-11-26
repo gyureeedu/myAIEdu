@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7주차 실습: 나의 프로필 카드</title>
+  <!-- 수강생이 파일을 더블클릭해 열기 때문에 상대 경로를 쓴다 (서버 없음) -->
+  <link rel="stylesheet" href="profile_card.css">
+</head>
+<body>
+  <header class="page-head no-print">
+    <h1>나의 프로필 카드 만들기</h1>
+    <p>왼쪽에 AI와 함께 다듬은 문구를 붙여 넣으면 오른쪽 카드가 바로 바뀝니다.</p>
+  </header>
+
+  <main class="layout">
+    <form id="profile-form" class="editor no-print" autocomplete="off">
+      <label>이름 또는 활동명
+        <input name="name" maxlength="20" value="박정민">
+      </label>
+      <label>나를 부르는 이름 (직업명)
+        <input name="role" maxlength="30" value="25년 차 물류 현장 코치">
+      </label>
+      <label>브랜드 한 줄
+        <textarea name="tagline" rows="2" maxlength="80">창고를 처음 맡은 관리자가 재고 실수 없이 출고하도록 돕습니다.</textarea>
+      </label>
+      <label>강점 3가지 (한 줄에 하나씩)
+        <textarea name="strengths" rows="3">재고 오차를 줄이는 현장 정리법
+신입도 바로 따라 하는 출고 순서 만들기
+거래처와 납기를 맞추는 조율력</textarea>
+      </label>
+      <label>30초 자기소개
+        <textarea name="intro" rows="4" maxlength="200">물류센터 세 곳을 운영하며 재고 오차를 절반으로 줄였습니다. 창고 일을 처음 맡아 막막하신 분께 바로 쓰는 방법을 알려 드립니다.</textarea>
+      </label>
+      <label>연락 방법 (업무용 이메일이나 오픈 프로필 권장)
+        <input name="contact" maxlength="60" value="오픈 프로필: 물류코치 박정민">
+      </label>
+      <p id="privacy-warning" class="warning" hidden></p>
+      <button type="button" id="print-button">인쇄 / PDF 저장</button>
+    </form>
+
+    <article class="card" aria-live="polite">
+      <p class="card-role" data-field="role"></p>
+      <h2 class="card-name" data-field="name"></h2>
+      <p class="card-tagline" data-field="tagline"></p>
+      <ul class="card-strengths" id="card-strengths"></ul>
+      <p class="card-intro" data-field="intro"></p>
+      <p class="card-contact" data-field="contact"></p>
+    </article>
+  </main>
+
+  <script src="profile_card.js"></script>
+</body>
+</html>

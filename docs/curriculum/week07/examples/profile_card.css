@@ -1,0 +1,81 @@
+/* 7주차 프로필 카드 예시 스타일.
+   4050 수강생 화면을 기준으로 글자를 기본보다 크게 잡았다. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1f2933;
+  background: #f4f6f8;
+}
+
+.page-head { padding: 24px 32px 0; }
+.page-head h1 { margin: 0 0 4px; font-size: 1.6rem; }
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) minmax(320px, 1fr);
+  gap: 32px;
+  padding: 24px 32px 48px;
+}
+
+.editor label { display: block; margin-bottom: 14px; font-weight: 600; }
+.editor input,
+.editor textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  font: inherit;
+  font-weight: 400;
+  border: 1px solid #c3ccd5;
+  border-radius: 8px;
+}
+
+.editor button {
+  padding: 12px 20px;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: #2f5d8a;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.warning {
+  padding: 10px 12px;
+  color: #8a3b00;
+  background: #fff4e5;
+  border-radius: 8px;
+}
+
+.card {
+  align-self: start;
+  padding: 36px;
+  background: #fff;
+  border-top: 8px solid #2f5d8a;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(31, 41, 51, 0.08);
+}
+
+.card-role { margin: 0; color: #2f5d8a; font-weight: 700; }
+.card-name { margin: 4px 0 12px; font-size: 2.2rem; }
+.card-tagline { font-size: 1.2rem; font-weight: 600; }
+.card-strengths { padding-left: 1.2em; }
+.card-intro { color: #3e4c59; }
+.card-contact { margin-top: 24px; font-size: 0.95rem; color: #616e7c; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+}
+
+/* 인쇄할 때는 입력란을 숨기고 카드만 한 장에 남긴다 */
+@media print {
+  body { background: #fff; }
+  .no-print { display: none; }
+  .layout { display: block; padding: 0; }
+  .card { box-shadow: none; }
+}

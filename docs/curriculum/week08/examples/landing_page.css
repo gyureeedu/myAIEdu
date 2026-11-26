@@ -1,0 +1,69 @@
+/* 8주차 소개 페이지 예시 스타일.
+   캡처나 인쇄로 실험에 바로 쓰도록 한 화면 폭(720px) 기준으로 잡았다. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #1f2933;
+  background: #fbfaf7;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 10px 16px;
+  background: #1f2933;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.toolbar button {
+  padding: 6px 12px;
+  font: inherit;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 64px 24px 48px;
+  text-align: center;
+  background: #e8f0e8;
+}
+
+.eyebrow { margin: 0; color: #3f6b3f; font-weight: 700; }
+.hero h1 { max-width: 720px; margin: 12px auto; font-size: 2rem; line-height: 1.35; }
+.lead { margin: 0; font-size: 1.15rem; }
+
+main { max-width: 720px; margin: 0 auto; padding: 24px; }
+section { margin: 32px 0; }
+h2 { font-size: 1.3rem; border-left: 6px solid #3f6b3f; padding-left: 10px; }
+
+.offer {
+  padding: 24px;
+  background: #fff;
+  border: 2px solid #3f6b3f;
+  border-radius: 12px;
+}
+
+.price { font-size: 1.15rem; font-weight: 700; }
+
+footer { padding: 24px; text-align: center; font-size: 0.85rem; color: #616e7c; }
+
+/* 편집 모드에서는 고칠 수 있는 곳을 점선으로 표시해 수강생이 헷갈리지 않게 한다 */
+body.editing [data-key] {
+  outline: 2px dashed #e0a100;
+  outline-offset: 4px;
+  background: #fffbea;
+}
+
+@media print {
+  .no-print { display: none; }
+}
