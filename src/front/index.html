@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4050 AI 업무 실습 8주</title>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="module" src="/assets/js/main.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <strong>4050 AI 업무 실습</strong>
+    <nav><a href="#curriculum">커리큘럼</a><a href="#apply">수강 신청</a><a href="#api-lab">API 실습</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>AI, 나만 모르는 거 아닐까 싶으셨죠?<br>내 업무로 8주면 충분합니다.</h1>
+    <p>이론은 빼고, 내 일부터 바꿉니다. 40·50대를 위한 AI 업무 실습 과정.</p>
+    <ul>
+      <li>내 업무로 하는 실습 중심</li>
+      <li>매 회차 5분 안전 교육</li>
+      <li>8주 · 업무 개선 프로젝트 발표</li>
+    </ul>
+    <a class="btn" href="#apply">수강 신청하기</a>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="curriculum">
+    <h2>8주 커리큘럼</h2>
+    <p class="sub">주차를 누르면 실습 내용과 그날의 안전 교육을 볼 수 있어요.</p>
+    <div id="weeks"><p class="sub">불러오는 중...</p></div>
+  </section>
+
+  <section id="apply">
+    <h2>수강 신청</h2>
+    <p class="sub">원하는 기수를 고르고 정보를 남겨 주세요.</p>
+
+    <div id="applyBox">
+      <h3 style="margin:0 0 12px;font-size:20px">1. 기수 선택</h3>
+      <div id="cohorts" class="cohorts"><p class="sub">불러오는 중...</p></div>
+
+      <h3 style="margin:0 0 12px;font-size:20px">2. 신청자 정보</h3>
+      <form id="form" novalidate>
+        <label for="name">이름</label>
+        <input id="name" type="text" autocomplete="name" placeholder="홍길동">
+
+        <label for="phone">연락처</label>
+        <input id="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="010-1234-5678">
+
+        <div class="row">
+          <div>
+            <label>연령대</label>
+            <div class="radios">
+              <label><input type="radio" name="age_group" value="40s"> 40대</label>
+              <label><input type="radio" name="age_group" value="50s"> 50대</label>
+            </div>
+          </div>
+          <div>
+            <label for="industry">업종·직무 <span class="opt">(선택)</span></label>
+            <input id="industry" type="text" placeholder="예: 영업관리, 식당 운영">
+          </div>
+        </div>
+
+        <label>나는 어느 쪽에 가깝나요? <span class="opt">(선택)</span></label>
+        <div class="radios">
+          <label><input type="radio" name="persona" value="manager"> 직장에서 일하는 관리자</label>
+          <label><input type="radio" name="persona" value="owner"> 가게·사업을 운영하는 사장</label>
+        </div>
+
+        <p class="note">입력하신 정보는 수강 안내 용도로만 쓰이며, 이름·연락처 외에는 선택 항목입니다.
+        AI 수업에서도 민감한 개인정보는 입력하지 않는 것을 기본으로 배웁니다.</p>
+
+        <button class="btn" id="submit" type="submit">수강 신청 완료하기</button>
+        <div id="msg" class="msg"></div>
+      </form>
+    </div>
+
+    <div id="done" class="done">
+      <h3 id="doneTitle"></h3>
+      <p id="doneBody"></p>
+      <button class="btn" id="again" type="button">다른 분도 신청하기</button>
+    </div>
+  </section>
+
+  <section id="api-lab">
+    <h2>API 실습</h2>
+    <p class="sub">서버가 제공하는 API 목록을 실제 명세에서 읽어 옵니다. 실행 버튼을 누르면 응답을 직접 볼 수 있어요.</p>
+    <div class="lab-tests">
+      <div class="lab-tests-head">
+        <h3>실습 테스트</h3>
+        <button class="btn btn-sm" id="runAllTests" type="button">모두 실행</button>
+      </div>
+      <p class="sub">버튼을 누르면 서버에 실제로 요청을 보내고 결과를 바로 알려 줍니다. 쓰기 테스트는 일부러 틀린 입력만 보내서 저장되는 데이터가 없습니다.</p>
+      <ul id="testList" class="test-list" aria-live="polite"></ul>
+    </div>
+    <div id="apiLab"><p class="sub">불러오는 중...</p></div>
+  </section>
+</main>
+
+<footer><div class="wrap">4050 AI 업무 실습 8주 · 문의는 신청 후 안내 연락 시 받아 주세요.</div></footer>
+</body>
+</html>

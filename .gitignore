@@ -1,0 +1,9 @@
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 런타임 데이터 (소스 아님, 커밋 대상 아님). 실행 시 data/edu.db가 새로 만들어진다.
+data/
+
+# 로컬 전용 Claude 설정
+.claude/settings.local.json
